@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111014">
+  <meta name="description" content="GERILS — an independent ecosystem of software projects, tools, and experiments.">
+  <title>GERILS — Independent Project Ecosystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>try{const t=localStorage.getItem('gerils-theme');if(t)document.documentElement.dataset.theme=t;const l=localStorage.getItem('gerils-lang');if(l)document.documentElement.lang=l;}catch(e){}</script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="GERILS home"><span class="wordmark-mark">G<span>/</span></span><span>GERILS</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#updates" data-i18n="navUpdates">Updates</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" aria-label="Language">
+          <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+          <span>/</span>
+          <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme"><span class="theme-icon">◐</span></button>
+        <a class="header-github" href="https://github.com/annsterdam2000-oss" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">INDEPENDENT SOFTWARE ECOSYSTEM</span></p>
+          <h1 data-i18n="heroTitle">Tools built to<br><span>look deeper.</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">GERILS is an independent ecosystem bringing together software projects focused on exploration, diagnostics, and practical engineering.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"><span data-i18n="exploreProjects">Explore projects</span><span>↘</span></a>
+            <a class="text-link" href="https://t.me/rapture_devlog" target="_blank" rel="noreferrer"><span data-i18n="followDevlog">Follow the devlog</span><span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-aside" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="core"><span>G</span><i></i></div>
+          <span class="orbit-label label-top">SYS / 01</span>
+          <span class="orbit-label label-bottom">BUILDING INDEPENDENTLY</span>
+          <span class="crosshair crosshair-a">+</span><span class="crosshair crosshair-b">+</span>
+        </div>
+        <div class="hero-foot"><span data-i18n="heroFoot">INDEPENDENT BY DESIGN</span><span>EST. 2025 — PRESENT</span></div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / <span data-i18n="projectsLabel">PROJECTS</span></p><h2 data-i18n="projectsTitle">A growing toolkit.</h2></div>
+          <p class="section-note" data-i18n="projectsNote">Separate tools. A shared engineering mindset.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-geryon">
+            <div class="card-topline"><span class="project-index">PROJECT / 001</span><span class="project-status"><i></i><span data-i18n="activeDevelopment">ACTIVE DEVELOPMENT</span></span></div>
+            <div class="project-symbol symbol-geryon" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Geryon <span>Recon</span></h3>
+            <p class="project-type" data-i18n="geryonType">DISTRIBUTED OSINT SYSTEM</p>
+            <p class="project-description" data-i18n="geryonDescription">A modular reconnaissance platform built around a server, agents, and a web panel. Designed to gather and organize publicly available information through dedicated modules.</p>
+            <div class="tag-list"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>AGPL-3.0</span></div>
+            <a class="card-link" href="https://github.com/annsterdam2000-oss/geryon-recon" target="_blank" rel="noreferrer"><span data-i18n="viewRepository">View repository</span><span>↗</span></a>
+          </article>
+          <article class="project-card project-iris">
+            <div class="card-topline"><span class="project-index">PROJECT / 002</span><span class="project-status"><i></i><span data-i18n="activeDevelopment">ACTIVE DEVELOPMENT</span></span></div>
+            <div class="project-symbol symbol-iris" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>IRIS</h3>
+            <p class="project-type" data-i18n="irisType">SYSTEM &amp; NETWORK DIAGNOSTICS</p>
+            <p class="project-description" data-i18n="irisDescription">A cross-platform, read-only utility for inspecting system and network information. Offers a CLI dashboard, keyboard-driven interface, and TXT/JSON export.</p>
+            <div class="tag-list"><span>Python</span><span>CLI / TUI</span><span>Cross-platform</span><span>MIT</span></div>
+            <a class="card-link" href="https://github.com/annsterdam2000-oss/IRIS" target="_blank" rel="noreferrer"><span data-i18n="viewRepository">View repository</span><span>↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-number">02 / <span data-i18n="aboutLabel">ABOUT</span></div>
+        <div class="about-content"><h2 data-i18n="aboutTitle">Independent projects.<br><span>One direction.</span></h2>
+          <div class="about-copy"><p data-i18n="aboutP1">GERILS is a shared home for independent software projects. Each project has its own purpose, repository, and release cycle.</p><p data-i18n="aboutP2">The focus is on useful tools, transparent development, and learning through building — not on promises or unnecessary complexity.</p></div>
+        </div>
+      </section>
+
+      <section class="updates-section section" id="updates">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / <span data-i18n="updatesLabel">UPDATES</span></p><h2 data-i18n="updatesTitle">Follow the work.</h2></div>
+          <p class="section-note" data-i18n="updatesNote">Development notes and project news.</p>
+        </div>
+        <a class="updates-link" href="https://t.me/rapture_devlog" target="_blank" rel="noreferrer"><span class="updates-icon">↗</span><span><strong data-i18n="telegramTitle">RAPTURE Devlog</strong><small data-i18n="telegramDescription">Project progress, technical notes, and updates on Telegram.</small></span><span class="updates-arrow">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#top"><span class="wordmark-mark">G<span>/</span></span><span>GERILS</span></a>
+      <p data-i18n="footerLine">Independent software. Built with intent.</p>
+      <div class="footer-links"><a href="https://github.com/annsterdam2000-oss" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://hub.xerj.org/contributors/annsterdam2000-oss" target="_blank" rel="noreferrer">XERJ ↗</a><a href="https://t.me/rapture_devlog" target="_blank" rel="noreferrer">Telegram ↗</a></div>
+      <span class="copyright">© <span id="year"></span> GERILS</span>
+    </footer>
+  </div>
+</body>
+</html>
