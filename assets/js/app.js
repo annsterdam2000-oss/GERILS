@@ -1,0 +1,81 @@
+const translations = {
+  en: {
+    navProjects:"Projects",navAbout:"About",navUpdates:"Updates",
+    heroEyebrow:"INDEPENDENT SOFTWARE ECOSYSTEM",heroTitle:'Tools built to<br><span>look deeper.</span>',
+    heroDescription:"GERILS is an independent ecosystem bringing together software projects focused on exploration, diagnostics, and practical engineering.",
+    exploreProjects:"Explore projects",followDevlog:"Follow the devlog",heroFoot:"INDEPENDENT BY DESIGN",
+    projectsLabel:"PROJECTS",projectsTitle:"A growing toolkit.",projectsNote:"Separate tools. A shared engineering mindset.",
+    activeDevelopment:"ACTIVE DEVELOPMENT",geryonType:"DISTRIBUTED OSINT SYSTEM",
+    geryonDescription:"A modular reconnaissance platform built around a server, agents, and a web panel. Designed to gather and organize publicly available information through dedicated modules.",
+    irisType:"SYSTEM & NETWORK DIAGNOSTICS",
+    irisDescription:"A cross-platform, read-only utility for inspecting system and network information. Offers a CLI dashboard, keyboard-driven interface, and TXT/JSON export.",
+    viewRepository:"View repository",aboutLabel:"ABOUT",aboutTitle:'Independent projects.<br><span>One direction.</span>',
+    aboutP1:"GERILS is a shared home for independent software projects. Each project has its own purpose, repository, and release cycle.",
+    aboutP2:"The focus is on useful tools, transparent development, and learning through building — not on promises or unnecessary complexity.",
+    updatesLabel:"UPDATES",updatesTitle:"Follow the work.",updatesNote:"Development notes and project news.",
+    telegramTitle:"RAPTURE Devlog",telegramDescription:"Project progress, technical notes, and updates on Telegram.",
+    footerLine:"Independent software. Built with intent."
+  },
+  ru: {
+    navProjects:"Проекты",navAbout:"О проекте",navUpdates:"Обновления",
+    heroEyebrow:"НЕЗАВИСИМАЯ ЭКОСИСТЕМА ПРОГРАММ",heroTitle:'Инструменты,<br><span>которые идут глубже.</span>',
+    heroDescription:"GERILS — независимая экосистема программных проектов, объединённых интересом к исследованию, диагностике и практической инженерии.",
+    exploreProjects:"Смотреть проекты",followDevlog:"Читать девлог",heroFoot:"НЕЗАВИСИМОСТЬ — ОСНОВА",
+    projectsLabel:"ПРОЕКТЫ",projectsTitle:"Набор инструментов.",projectsNote:"Разные инструменты. Общий инженерный подход.",
+    activeDevelopment:"В РАЗРАБОТКЕ",geryonType:"РАСПРЕДЕЛЁННАЯ OSINT-СИСТЕМА",
+    geryonDescription:"Модульная платформа для сбора и систематизации общедоступной информации. Архитектура включает сервер, агентов и веб-панель.",
+    irisType:"ДИАГНОСТИКА СИСТЕМЫ И СЕТИ",
+    irisDescription:"Кроссплатформенная утилита только для чтения, предназначенная для просмотра системной и сетевой информации. Включает CLI-панель, управление с клавиатуры и экспорт в TXT/JSON.",
+    viewRepository:"Открыть репозиторий",aboutLabel:"О ПРОЕКТЕ",aboutTitle:'Независимые проекты.<br><span>Общее направление.</span>',
+    aboutP1:"GERILS — общая площадка для независимых программных проектов. У каждого проекта свои задачи, репозиторий и цикл разработки.",
+    aboutP2:"В центре внимания — полезные инструменты, открытый процесс разработки и обучение через практику, а не громкие обещания и лишняя сложность.",
+    updatesLabel:"ОБНОВЛЕНИЯ",updatesTitle:"Следите за разработкой.",updatesNote:"Заметки о разработке и новости проектов.",
+    telegramTitle:"RAPTURE Devlog",telegramDescription:"Ход разработки, технические заметки и обновления в Telegram.",
+    footerLine:"Независимое ПО. Создано с пониманием цели."
+  }
+};
+const root = document.documentElement;
+const langButtons = document.querySelectorAll("[data-lang]");
+function setLanguage(lang){
+  const dict = translations[lang] || translations.en;
+  root.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const value = dict[el.dataset.i18n];
+    if(value !== undefined) el.innerHTML = value;
+  });
+  langButtons.forEach(button=>{
+    const active = button.dataset.lang === lang;
+    button.classList.toggle("active",active);
+    button.setAttribute("aria-pressed",String(active));
+  });
+  try{localStorage.setItem("gerils-lang",lang);}catch(e){}
+}
+langButtons.forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.lang)));
+let savedLang = "en";
+try{savedLang = localStorage.getItem("gerils-lang") || "en";}catch(e){}
+setLanguage(savedLang);
+
+const themeButton = document.querySelector(".theme-toggle");
+function setTheme(theme){
+  root.dataset.theme = theme;
+  try{localStorage.setItem("gerils-theme",theme);}catch(e){}
+  themeButton.setAttribute("aria-label",theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  themeButton.title = theme === "dark" ? "Light theme" : "Dark theme";
+  document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#111014" : "#f7f6f8";
+}
+let savedTheme = "dark";
+try{savedTheme = localStorage.getItem("gerils-theme") || "dark";}catch(e){}
+setTheme(savedTheme);
+themeButton.addEventListener("click",()=>setTheme(root.dataset.theme === "dark" ? "light" : "dark"));
+
+const menuButton = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".main-nav");
+menuButton.addEventListener("click",()=>{
+  const open = nav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded",String(open));
+});
+nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+  nav.classList.remove("open");
+  menuButton.setAttribute("aria-expanded","false");
+}));
+document.getElementById("year").textContent = new Date().getFullYear();
