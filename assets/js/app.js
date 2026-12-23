@@ -14,7 +14,9 @@ const translations = {
     aboutP2:"The focus is on useful tools, transparent development, and learning through building — not on promises or unnecessary complexity.",
     updatesLabel:"UPDATES",updatesTitle:"Follow the work.",updatesNote:"Development notes and project news.",
     telegramTitle:"RAPTURE Devlog",telegramDescription:"Project progress, technical notes, and updates on Telegram.",
-    footerLine:"Independent software. Built with intent."
+    footerLine:"Independent software. Built with intent.",
+    pageProjectsTitle:"A growing toolkit.",pageProjectsDescription:"Separate tools. A shared engineering mindset.",pageAboutTitle:"Independent by design.",pageAboutDescription:"A shared home for independent software projects.",pageDevlogTitle:"Follow the work.",pageDevlogDescription:"Development notes and project news.",
+    overviewProjectsTitle:"Explore the tools.",overviewProjectsText:"Geryon Recon and IRIS.",overviewAboutTitle:"Understand the ecosystem.",overviewAboutText:"Purpose, principles, and direction.",overviewDevlogTitle:"Follow development.",overviewDevlogText:"Notes and project updates."
   },
   ru: {
     navProjects:"Проекты",navAbout:"О проекте",navUpdates:"Обновления",
@@ -31,7 +33,9 @@ const translations = {
     aboutP2:"В центре внимания — полезные инструменты, открытый процесс разработки и обучение через практику, а не громкие обещания и лишняя сложность.",
     updatesLabel:"ОБНОВЛЕНИЯ",updatesTitle:"Следите за разработкой.",updatesNote:"Заметки о разработке и новости проектов.",
     telegramTitle:"RAPTURE Devlog",telegramDescription:"Ход разработки, технические заметки и обновления в Telegram.",
-    footerLine:"Независимое ПО. Создано с пониманием цели."
+    footerLine:"Независимое ПО. Создано с пониманием цели.",
+    pageProjectsTitle:"Набор инструментов.",pageProjectsDescription:"Разные инструменты. Общий инженерный подход.",pageAboutTitle:"Независимость — основа.",pageAboutDescription:"Общая площадка для независимых программных проектов.",pageDevlogTitle:"Следите за разработкой.",pageDevlogDescription:"Заметки о разработке и новости проектов.",
+    overviewProjectsTitle:"Изучить инструменты.",overviewProjectsText:"Geryon Recon и IRIS.",overviewAboutTitle:"Об экосистеме.",overviewAboutText:"Цели, принципы и направление.",overviewDevlogTitle:"Следить за разработкой.",overviewDevlogText:"Заметки и обновления проектов."
   }
 };
 const root = document.documentElement;
