@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111014">
+  <meta name="description" content="Explore Geryon Recon and IRIS, independent software projects in the GERILS ecosystem.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GERILS">
+  <meta property="og:title" content="Projects — GERILS">
+  <meta property="og:description" content="Explore Geryon Recon and IRIS, independent software projects in the GERILS ecosystem.">
+  <meta property="og:url" content="https://annsterdam2000-oss.github.io/GERILS/projects.html">
+  <link rel="canonical" href="https://annsterdam2000-oss.github.io/GERILS/projects.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GERILS — Independent Project Ecosystem">
+  <meta name="twitter:description" content="Independent software projects focused on exploration, diagnostics, and practical engineering.">
+  <title>Projects — GERILS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("gerils-theme");
+      document.documentElement.dataset.theme = savedTheme === "light" ? "light" : "dark";
+
+      const savedLang = localStorage.getItem("gerils-lang");
+      document.documentElement.lang = savedLang === "ru" ? "ru" : "en";
+    } catch (e) {}
+  </script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="index.html#top" aria-label="GERILS home"><span class="wordmark-mark">G<span>/</span></span><span>GERILS</span></a>
+      <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="projects.html" data-i18n="navProjects" aria-current="page">Projects</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="devlog.html" data-i18n="navUpdates">Updates</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+          <span>/</span>
+          <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme"><span class="theme-icon">◐</span></button>
+        <a class="header-github" href="https://github.com/annsterdam2000-oss" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      </div>
+    </header>
+
+    <main id="top" tabindex="-1">
+<section class="page-intro"><p class="eyebrow">01 / PROJECTS</p><h1><span data-i18n="pageProjectsTitle"></span></h1><p data-i18n="pageProjectsDescription"></p></section>      <section class="section projects-section" id="projects">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / <span data-i18n="projectsLabel">PROJECTS</span></p><h2 data-i18n="projectsTitle">A growing toolkit.</h2></div>
+          <p class="section-note" data-i18n="projectsNote">Separate tools. A shared engineering mindset.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-geryon">
+            <div class="card-topline"><span class="project-index">PROJECT / 001</span><span class="project-status"><i></i><span data-i18n="activeDevelopment">ACTIVE DEVELOPMENT</span></span></div>
+            <div class="project-symbol symbol-geryon" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Geryon <span>Recon</span></h3>
+            <p class="project-type" data-i18n="geryonType">DISTRIBUTED OSINT SYSTEM</p>
+            <p class="project-description" data-i18n="geryonDescription">A modular reconnaissance platform built around a server, agents, and a web panel. Designed to gather and organize publicly available information through dedicated modules.</p>
+            <div class="tag-list"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>AGPL-3.0</span></div>
+            <a class="card-link" href="https://github.com/annsterdam2000-oss/geryon-recon" target="_blank" rel="noreferrer"><span data-i18n="viewRepository">View repository</span><span>↗</span></a>
+          </article>
+          <article class="project-card project-iris">
+            <div class="card-topline"><span class="project-index">PROJECT / 002</span><span class="project-status"><i></i><span data-i18n="activeDevelopment">ACTIVE DEVELOPMENT</span></span></div>
+            <div class="project-symbol symbol-iris" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>IRIS</h3>
+            <p class="project-type" data-i18n="irisType">SYSTEM &amp; NETWORK DIAGNOSTICS</p>
+            <p class="project-description" data-i18n="irisDescription">A cross-platform, read-only utility for inspecting system and network information. Offers a CLI dashboard, keyboard-driven interface, and TXT/JSON export.</p>
+            <div class="tag-list"><span>Python</span><span>CLI / TUI</span><span>Cross-platform</span><span>MIT</span></div>
+            <a class="card-link" href="https://github.com/annsterdam2000-oss/IRIS" target="_blank" rel="noreferrer"><span data-i18n="viewRepository">View repository</span><span>↗</span></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="index.html#top"><span class="wordmark-mark">G<span>/</span></span><span>GERILS</span></a>
+      <p data-i18n="footerLine">Independent software. Built with intent.</p>
+      <div class="footer-links"><a href="https://github.com/annsterdam2000-oss" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://hub.xerj.org/contributors/annsterdam2000-oss" target="_blank" rel="noreferrer">XERJ ↗</a><a href="https://t.me/rapture_devlog" target="_blank" rel="noreferrer">Telegram ↗</a></div>
+      <span class="copyright">© <span id="year"></span> GERILS</span>
+    </footer>
+  </div>
+</body>
+</html>
