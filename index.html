@@ -10,6 +10,7 @@
   <meta property="og:title" content="GERILS — Independent Project Ecosystem">
   <meta property="og:description" content="Independent software projects focused on exploration, diagnostics, and practical engineering.">
   <meta property="og:url" content="https://annsterdam2000-oss.github.io/GERILS/">
+  <link rel="canonical" href="https://annsterdam2000-oss.github.io/GERILS/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="GERILS — Independent Project Ecosystem">
   <meta name="twitter:description" content="Independent software projects focused on exploration, diagnostics, and practical engineering.">
@@ -18,7 +19,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script>try{const t=localStorage.getItem('gerils-theme');if(t)document.documentElement.dataset.theme=t;const l=localStorage.getItem('gerils-lang');if(l)document.documentElement.lang=l;}catch(e){}</script>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("gerils-theme");
+      document.documentElement.dataset.theme = savedTheme === "light" ? "light" : "dark";
+
+      const savedLang = localStorage.getItem("gerils-lang");
+      document.documentElement.lang = savedLang === "ru" ? "ru" : "en";
+    } catch (e) {}
+  </script>
   <script src="assets/js/app.js" defer></script>
 </head>
 <body>
@@ -32,7 +41,7 @@
         <a href="#updates" data-i18n="navUpdates">Updates</a>
       </nav>
       <div class="header-actions">
-        <div class="language-switch" aria-label="Language">
+        <div class="language-switch" role="group" aria-label="Language">
           <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
           <span>/</span>
           <button type="button" data-lang="ru" aria-pressed="false">RU</button>
