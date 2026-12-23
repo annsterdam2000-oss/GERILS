@@ -16,7 +16,7 @@ const translations = {
     telegramTitle:"RAPTURE Devlog",telegramDescription:"Project progress, technical notes, and updates on Telegram.",
     footerLine:"Independent software. Built with intent.",
     pageProjectsTitle:"A growing toolkit.",pageProjectsDescription:"Separate tools. A shared engineering mindset.",pageAboutTitle:"Independent by design.",pageAboutDescription:"A shared home for independent software projects.",pageDevlogTitle:"Follow the work.",pageDevlogDescription:"Development notes and project news.",
-    overviewProjectsTitle:"Explore the tools.",overviewProjectsText:"Geryon Recon and IRIS.",overviewAboutTitle:"Understand the ecosystem.",overviewAboutText:"Purpose, principles, and direction.",overviewDevlogTitle:"Follow development.",overviewDevlogText:"Notes and project updates."
+    overviewProjectsTitle:"Explore the tools.",overviewProjectsText:"Geryon Recon and IRIS.",overviewAboutTitle:"Understand the ecosystem.",overviewAboutText:"Purpose, principles, and direction.",overviewDevlogTitle:"Follow development.",overviewDevlogText:"Notes and project updates.",overviewCharterTitle:"The charter.",overviewCharterText:"Rules of the Monetka community."
   },
   ru: {
     navProjects:"Проекты",navAbout:"О проекте",navUpdates:"Обновления",navRules:"Устав",
@@ -35,7 +35,7 @@ const translations = {
     telegramTitle:"RAPTURE Devlog",telegramDescription:"Ход разработки, технические заметки и обновления в Telegram.",
     footerLine:"Независимое ПО. Создано с пониманием цели.",
     pageProjectsTitle:"Набор инструментов.",pageProjectsDescription:"Разные инструменты. Общий инженерный подход.",pageAboutTitle:"Независимость — основа.",pageAboutDescription:"Общая площадка для независимых программных проектов.",pageDevlogTitle:"Следите за разработкой.",pageDevlogDescription:"Заметки о разработке и новости проектов.",
-    overviewProjectsTitle:"Изучить инструменты.",overviewProjectsText:"Geryon Recon и IRIS.",overviewAboutTitle:"Об экосистеме.",overviewAboutText:"Цели, принципы и направление.",overviewDevlogTitle:"Следить за разработкой.",overviewDevlogText:"Заметки и обновления проектов."
+    overviewProjectsTitle:"Изучить инструменты.",overviewProjectsText:"Geryon Recon и IRIS.",overviewAboutTitle:"Об экосистеме.",overviewAboutText:"Цели, принципы и направление.",overviewDevlogTitle:"Следить за разработкой.",overviewDevlogText:"Заметки и обновления проектов.",overviewCharterTitle:"Устав Монетки.",overviewCharterText:"Правила Пивзавода «Монетка». "
   }
 };
 const root = document.documentElement;
