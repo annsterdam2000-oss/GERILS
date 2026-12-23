@@ -37,18 +37,19 @@ const translations = {
 const root = document.documentElement;
 const langButtons = document.querySelectorAll("[data-lang]");
 function setLanguage(lang){
-  const dict = translations[lang] || translations.en;
-  root.lang = lang;
+  const activeLang = lang === "ru" ? "ru" : "en";
+  const dict = translations[activeLang];
+  root.lang = activeLang;
   document.querySelectorAll("[data-i18n]").forEach(el=>{
     const value = dict[el.dataset.i18n];
     if(value !== undefined) el.innerHTML = value;
   });
   langButtons.forEach(button=>{
-    const active = button.dataset.lang === lang;
+    const active = button.dataset.lang === activeLang;
     button.classList.toggle("active",active);
     button.setAttribute("aria-pressed",String(active));
   });
-  try{localStorage.setItem("gerils-lang",lang);}catch(e){}
+  try{localStorage.setItem("gerils-lang",activeLang);}catch(e){}
 }
 langButtons.forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.lang)));
 let savedLang = "en";
@@ -57,11 +58,12 @@ setLanguage(savedLang);
 
 const themeButton = document.querySelector(".theme-toggle");
 function setTheme(theme){
-  root.dataset.theme = theme;
-  try{localStorage.setItem("gerils-theme",theme);}catch(e){}
-  themeButton.setAttribute("aria-label",theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
-  themeButton.title = theme === "dark" ? "Light theme" : "Dark theme";
-  document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#111014" : "#f7f6f8";
+  const activeTheme = theme === "light" ? "light" : "dark";
+  root.dataset.theme = activeTheme;
+  try{localStorage.setItem("gerils-theme",activeTheme);}catch(e){}
+  themeButton.setAttribute("aria-label",activeTheme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  themeButton.title = activeTheme === "dark" ? "Light theme" : "Dark theme";
+  document.querySelector('meta[name="theme-color"]').content = activeTheme === "dark" ? "#111014" : "#f7f6f8";
 }
 let savedTheme = "dark";
 try{savedTheme = localStorage.getItem("gerils-theme") || "dark";}catch(e){}
