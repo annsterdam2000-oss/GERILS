@@ -1,6 +1,6 @@
 const translations = {
   en: {
-    navProjects:"Projects",navAbout:"About",navUpdates:"Updates",
+    navProjects:"Projects",navAbout:"About",navUpdates:"Updates",navRules:"Charter",
     heroEyebrow:"INDEPENDENT SOFTWARE ECOSYSTEM",heroTitle:'Tools built to<br><span>look deeper.</span>',
     heroDescription:"GERILS is an independent ecosystem bringing together software projects focused on exploration, diagnostics, and practical engineering.",
     exploreProjects:"Explore projects",followDevlog:"Follow the devlog",heroFoot:"INDEPENDENT BY DESIGN",
@@ -19,7 +19,7 @@ const translations = {
     overviewProjectsTitle:"Explore the tools.",overviewProjectsText:"Geryon Recon and IRIS.",overviewAboutTitle:"Understand the ecosystem.",overviewAboutText:"Purpose, principles, and direction.",overviewDevlogTitle:"Follow development.",overviewDevlogText:"Notes and project updates."
   },
   ru: {
-    navProjects:"Проекты",navAbout:"О проекте",navUpdates:"Обновления",
+    navProjects:"Проекты",navAbout:"О проекте",navUpdates:"Обновления",navRules:"Устав",
     heroEyebrow:"НЕЗАВИСИМАЯ ЭКОСИСТЕМА ПРОГРАММ",heroTitle:'Инструменты,<br><span>которые идут глубже.</span>',
     heroDescription:"GERILS — независимая экосистема программных проектов, объединённых интересом к исследованию, диагностике и практической инженерии.",
     exploreProjects:"Смотреть проекты",followDevlog:"Читать девлог",heroFoot:"НЕЗАВИСИМОСТЬ — ОСНОВА",
