@@ -17,3 +17,7 @@
 .overview-card strong{font-size:19px;letter-spacing:-.04em}.overview-card small{font-size:11px;color:var(--muted)}
 .overview-card b{position:absolute;right:22px;bottom:20px;color:var(--accent);font-weight:400}
 @media(max-width:620px){.page-intro{padding:60px 0 42px}.overview-grid{grid-template-columns:1fr;padding:42px 0 65px}.overview-card{min-height:155px}}
+
+/* GERILS identity */
+.wordmark-symbol{display:block;width:30px;height:30px;flex:0 0 auto;color:var(--text)}
+.footer-wordmark .wordmark-symbol{width:24px;height:24px}
