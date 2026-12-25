@@ -9,6 +9,8 @@ const translations = {
     geryonDescription:"A modular reconnaissance platform built around a server, agents, and a web panel. Designed to gather and organize publicly available information through dedicated modules.",
     irisType:"SYSTEM & NETWORK DIAGNOSTICS",
     irisDescription:"A cross-platform, read-only utility for inspecting system and network information. Offers a CLI dashboard, keyboard-driven interface, and TXT/JSON export.",
+    horizonType:"BROWSER-BASED INCREMENTAL GAME",
+    horizonDescription:"A browser-based incremental game about restoring an abandoned infrastructure, deploying agents, handling incidents, and uncovering the story through archived records.",
     viewRepository:"View repository",aboutLabel:"ABOUT",aboutTitle:'Independent projects.<br><span>One direction.</span>',
     aboutP1:"GERILS is a shared home for independent software projects. Each project has its own purpose, repository, and release cycle.",
     aboutP2:"The focus is on useful tools, transparent development, and learning through building — not on promises or unnecessary complexity.",
@@ -16,7 +18,7 @@ const translations = {
     telegramTitle:"RAPTURE Devlog",telegramDescription:"Project progress, technical notes, and updates on Telegram.",
     footerLine:"Independent software. Built with intent.",
     pageProjectsTitle:"A growing toolkit.",pageProjectsDescription:"Separate tools. A shared engineering mindset.",pageAboutTitle:"Independent by design.",pageAboutDescription:"A shared home for independent software projects.",pageDevlogTitle:"Follow the work.",pageDevlogDescription:"Development notes and project news.",
-    overviewProjectsTitle:"Explore the tools.",overviewProjectsText:"Geryon Recon and IRIS.",overviewAboutTitle:"Understand the ecosystem.",overviewAboutText:"Purpose, principles, and direction.",overviewDevlogTitle:"Follow development.",overviewDevlogText:"Notes and project updates.",overviewCharterTitle:"The charter.",overviewCharterText:"Rules of the Monetka community."
+    overviewProjectsTitle:"Explore the tools.",overviewProjectsText:"Geryon Recon, IRIS, and New HORIZON.",overviewAboutTitle:"Understand the ecosystem.",overviewAboutText:"Purpose, principles, and direction.",overviewDevlogTitle:"Follow development.",overviewDevlogText:"Notes and project updates.",overviewCharterTitle:"The charter.",overviewCharterText:"Rules of the Monetka community."
   },
   ru: {
     navProjects:"Проекты",navAbout:"О проекте",navUpdates:"Обновления",navRules:"Устав",
@@ -28,6 +30,8 @@ const translations = {
     geryonDescription:"Модульная платформа для сбора и систематизации общедоступной информации. Архитектура включает сервер, агентов и веб-панель.",
     irisType:"ДИАГНОСТИКА СИСТЕМЫ И СЕТИ",
     irisDescription:"Кроссплатформенная утилита только для чтения, предназначенная для просмотра системной и сетевой информации. Включает CLI-панель, управление с клавиатуры и экспорт в TXT/JSON.",
+    horizonType:"БРАУЗЕРНАЯ INCREMENTAL-ИГРА",
+    horizonDescription:"Браузерная incremental-игра о восстановлении заброшенной инфраструктуры, развёртывании агентов, системных инцидентах и раскрытии сюжета через архивные записи.",
     viewRepository:"Открыть репозиторий",aboutLabel:"О ПРОЕКТЕ",aboutTitle:'Независимые проекты.<br><span>Общее направление.</span>',
     aboutP1:"GERILS — общая площадка для независимых программных проектов. У каждого проекта свои задачи, репозиторий и цикл разработки.",
     aboutP2:"В центре внимания — полезные инструменты, открытый процесс разработки и обучение через практику, а не громкие обещания и лишняя сложность.",
@@ -35,7 +39,7 @@ const translations = {
     telegramTitle:"RAPTURE Devlog",telegramDescription:"Ход разработки, технические заметки и обновления в Telegram.",
     footerLine:"Независимое ПО. Создано с пониманием цели.",
     pageProjectsTitle:"Набор инструментов.",pageProjectsDescription:"Разные инструменты. Общий инженерный подход.",pageAboutTitle:"Независимость — основа.",pageAboutDescription:"Общая площадка для независимых программных проектов.",pageDevlogTitle:"Следите за разработкой.",pageDevlogDescription:"Заметки о разработке и новости проектов.",
-    overviewProjectsTitle:"Изучить инструменты.",overviewProjectsText:"Geryon Recon и IRIS.",overviewAboutTitle:"Об экосистеме.",overviewAboutText:"Цели, принципы и направление.",overviewDevlogTitle:"Следить за разработкой.",overviewDevlogText:"Заметки и обновления проектов.",overviewCharterTitle:"Устав Монетки.",overviewCharterText:"Правила Пивзавода «Монетка». "
+    overviewProjectsTitle:"Изучить проекты.",overviewProjectsText:"Geryon Recon, IRIS и New HORIZON.",overviewAboutTitle:"Об экосистеме.",overviewAboutText:"Цели, принципы и направление.",overviewDevlogTitle:"Следить за разработкой.",overviewDevlogText:"Заметки и обновления проектов.",overviewCharterTitle:"Устав Монетки.",overviewCharterText:"Правила Пивзавода «Монетка». "
   }
 };
 const root = document.documentElement;
