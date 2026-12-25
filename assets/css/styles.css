@@ -19,7 +19,7 @@
 @media(max-width:620px){.page-intro{padding:60px 0 42px}.overview-grid{grid-template-columns:1fr;padding:42px 0 65px}.overview-card{min-height:155px}}
 
 /* GERILS identity */
-.wordmark-symbol{display:block;width:28px;height:26px;flex:0 0 auto;color:var(--text)}
+.wordmark-symbol{display:block;width:22px;height:22px;flex:0 0 auto;color:var(--text)}
 .footer-wordmark .wordmark-symbol{width:24px;height:24px}
 
 /* External SVG images do not inherit currentColor from the page. */
