@@ -21,3 +21,7 @@
 /* GERILS identity */
 .wordmark-symbol{display:block;width:30px;height:30px;flex:0 0 auto;color:var(--text)}
 .footer-wordmark .wordmark-symbol{width:24px;height:24px}
+
+/* External SVG images do not inherit currentColor from the page. */
+:root[data-theme="dark"] .wordmark-symbol{filter:brightness(0) invert(1)}
+:root[data-theme="light"] .wordmark-symbol{filter:brightness(0)}
